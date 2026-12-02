@@ -1,7 +1,7 @@
 {
   "name": "gerenciador-de-podcasts---api-nodejs-com-typescript-e-http-module",
   "version": "1.0.0",
-  "description": "",
+  "description": "API de podcasts em vídeo com Node.js puro (módulo http) e TypeScript",
   "main": "index.js",
   "directories": {
     "doc": "docs"
@@ -16,7 +16,7 @@
     "start:dev": "tsx --env-file=.env src/server.ts",
     "start:watch": "tsx --watch --env-file=.env src/server.ts",
     "dist": "tsup src",
-    "start:dist": "npm run dist && --env-file=.env node server.js"
+    "start:dist": "npm run dist && node --env-file=.env dist/server.js"
   },
   "keywords": [],
   "author": "",

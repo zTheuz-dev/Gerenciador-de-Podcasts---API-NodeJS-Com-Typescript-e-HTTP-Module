@@ -3,7 +3,8 @@ import fs from "fs";
 import path from "path";
 
 
-const pathData = path.join (__dirname, "podcast.json");
+// Caminho a partir da raiz do projeto: funciona tanto no start:dev quanto no build (dist)
+const pathData = path.join(process.cwd(), "src", "data", "podcast.json");
 
 export const repositoryPodcasts = async (
     podcastName?: string
